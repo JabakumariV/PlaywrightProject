@@ -18,6 +18,7 @@ const charText=await framePage.locator(".text h2").textContent();
 console.log(charText.split(" ")[1]);
 //this is first change
 //this is second change and adding to the develope branch
+//changes to the develop branch
 
 
 });
