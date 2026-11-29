@@ -17,6 +17,7 @@ await framePage.locator("li a[href*='lifetime-access']:visible").click();
 const charText=await framePage.locator(".text h2").textContent();
 console.log(charText.split(" ")[1]);
 //this is first change
+//this is second change and adding to the develope branch
 
 
 });
