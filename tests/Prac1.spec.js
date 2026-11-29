@@ -20,6 +20,6 @@ console.log(charText.split(" ")[1]);
 //this is second change and adding to the develope branch
 //changes to the develop branch
 
-
+//second changes to the develop branch
 });
 
